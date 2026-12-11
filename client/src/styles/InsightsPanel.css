@@ -1,0 +1,45 @@
+.insights-panel {
+  margin-top: 40px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
+
+.insight-card {
+  background: white;
+
+  padding: 28px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 4px 15px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.insight-card:hover {
+  transform: translateY(-5px);
+}
+
+.insight-card h3 {
+  color: #20345c;
+
+  margin-bottom: 15px;
+
+  font-size: 1.1rem;
+}
+
+.insight-card p {
+  color: #475569;
+
+  line-height: 1.7;
+
+  font-size: 1rem;
+
+  font-weight: 500;
+}
