@@ -110,7 +110,7 @@ TrackMyBudget-v2
 
 ## Author
 
-Anushka Yerrabelli
+Sriyuktha Velukanti
 
 Computer Science and Engineering Student
 
